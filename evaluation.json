@@ -1,0 +1,154 @@
+{
+  "matrix": {
+    "TP": 552439,
+    "FN": 5207,
+    "FP": 4435,
+    "TN": 2268662
+  },
+  "rates": {
+    "Precision": 99.2035900401168,
+    "Recall / Detection Rate": 99.0662535013252,
+    "F1-score": 99.13487420593619,
+    "Accuracy": 99.65938271330177,
+    "False Positive Rate": 0.19510825978829763,
+    "False Negative Rate": 0.9337464986747865
+  },
+  "attacks": [
+    {
+      "Attack": "DoS Hulk",
+      "Flows": 231073,
+      "Detected": 229475,
+      "Missed": 1598,
+      "Recall": 99.30844365200608
+    },
+    {
+      "Attack": "PortScan",
+      "Flows": 158930,
+      "Detected": 158880,
+      "Missed": 50,
+      "Recall": 99.96853960863272
+    },
+    {
+      "Attack": "DDoS",
+      "Flows": 128027,
+      "Detected": 127851,
+      "Missed": 176,
+      "Recall": 99.86252899778952
+    },
+    {
+      "Attack": "DoS GoldenEye",
+      "Flows": 10293,
+      "Detected": 10130,
+      "Missed": 163,
+      "Recall": 98.41639949480229
+    },
+    {
+      "Attack": "FTP-Patator",
+      "Flows": 7938,
+      "Detected": 7932,
+      "Missed": 6,
+      "Recall": 99.92441421012849
+    },
+    {
+      "Attack": "SSH-Patator",
+      "Flows": 5897,
+      "Detected": 5825,
+      "Missed": 72,
+      "Recall": 98.77904018992709
+    },
+    {
+      "Attack": "DoS slowloris",
+      "Flows": 5796,
+      "Detected": 5770,
+      "Missed": 26,
+      "Recall": 99.55141476880607
+    },
+    {
+      "Attack": "DoS Slowhttptest",
+      "Flows": 5499,
+      "Detected": 5464,
+      "Missed": 35,
+      "Recall": 99.36352064011639
+    },
+    {
+      "Attack": "Bot",
+      "Flows": 1966,
+      "Detected": 854,
+      "Missed": 1112,
+      "Recall": 43.438453713123096
+    },
+    {
+      "Attack": "Web Attack - Brute Force",
+      "Flows": 1507,
+      "Detected": 197,
+      "Missed": 1310,
+      "Recall": 13.072329130723292
+    },
+    {
+      "Attack": "Web Attack - XSS",
+      "Flows": 652,
+      "Detected": 26,
+      "Missed": 626,
+      "Recall": 3.9877300613496933
+    },
+    {
+      "Attack": "Infiltration",
+      "Flows": 36,
+      "Detected": 19,
+      "Missed": 17,
+      "Recall": 52.77777777777778
+    },
+    {
+      "Attack": "Web Attack - Sql Injection",
+      "Flows": 21,
+      "Detected": 7,
+      "Missed": 14,
+      "Recall": 33.333333333333336
+    },
+    {
+      "Attack": "Heartbleed",
+      "Flows": 11,
+      "Detected": 9,
+      "Missed": 2,
+      "Recall": 81.81818181818181
+    }
+  ],
+  "performance": {
+    "Processing Time": [
+      0.9405310994770844,
+      "s"
+    ],
+    "Response Time": [
+      1.9933599964133464,
+      "ms"
+    ],
+    "Throughput": [
+      3009728.228629371,
+      "flows/s"
+    ],
+    "CPU Usage": [
+      2.5133629670487134,
+      "%"
+    ],
+    "Memory Usage": [
+      467.82421875,
+      "MiB"
+    ],
+    "Total evaluation time": [
+      256.64899650000734,
+      "s"
+    ]
+  },
+  "details": {
+    "Completed UTC": "2026-12-24T13:41:44+00:00",
+    "Dataset": "CIC-IDS2017 (all eight local captures)",
+    "Evaluated flows": 2830743,
+    "Estimator": "scikit-learn 1.10.0 DecisionTreeClassifier {'max_depth': 14, 'min_samples_leaf': 5, 'random_state': 42}",
+    "Features": "port, duration, fwd, bwd, fbytes, bbytes",
+    "Validation": "5 folds grouped by model inputs, attack vs benign",
+    "Processing and throughput": "Prediction batches only, including input selection and output storage",
+    "Response time definition": "95th percentile of 688 full 4096-flow prediction batches",
+    "CPU and memory": "Average process CPU over 12 logical CPUs and sampled peak process RSS (50 ms) during evaluation"
+  },
+  "index_digest": "ee61ce893a2dca13b5a45f8a929691ce933d0d420bc333308b127f623196f532"
+}
