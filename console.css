@@ -1,0 +1,131 @@
+#console{--bg:#11161d;--surface:#1b222c;--line:#313c48;--muted:#a8b6c7;--fg:#f1f5fa;--green:#71dc84;--teal:#38d4b8;--red:#ff816f;--blue:#63b4ff;color:var(--fg);background:var(--bg);font:14px/1.4 "Segoe UI",Arial,sans-serif;min-width:0;container-type:inline-size;font-variant-numeric:tabular-nums}
+#console *{box-sizing:border-box}#console button,#console input,#console select{font:inherit;color:inherit;border:0;margin:0}
+#console button,#console a,#console select{cursor:pointer;transition:background .14s,color .14s}
+#console button{padding:0;background:transparent}#console button:focus-visible,#console a:focus-visible,#console select:focus-visible{outline:2px solid var(--green);outline-offset:-2px}#console a{color:inherit;text-decoration:none}
+#console h1,#console h2,#console p{font:inherit;margin:0;padding:0;line-height:1.3;color:inherit}
+#console svg{display:block;flex:none;overflow:visible}
+#console .bar,#console nav,#console .title,#console .row,#console .legend,#console .titlebar,#console .pair,#console .brand,#console .tools,#console .kpihead,#console .search,#console .web,#console .chartmode,#console .input{display:flex;align-items:center}
+#console .bar{padding:0 clamp(16px,2.25vw,42px);min-height:60px;gap:clamp(18px,3.4vw,64px);background:#090d12;border-bottom:1px solid #343e49}
+#console .brand{gap:16px;white-space:nowrap;letter-spacing:-.2px;font-size:15px;font-weight:600}
+#console .wordmark{font:700 28px/1 Arial,sans-serif;letter-spacing:-1.45px;color:white}
+#console .wordmark b{color:#76e04c;font-size:1.01em;margin-left:1px}
+#console .brand span+span{border-left:1px solid #404a55;padding-left:16px}
+#console nav{gap:clamp(17px,2.2vw,40px);align-self:stretch}
+#console nav button{height:100%;font-size:14px;letter-spacing:.03px;color:#b6c2d2;white-space:nowrap;font-weight:500;position:relative}
+#console nav button.active{color:#fff;font-weight:600}
+#console .short{display:none}
+#console button:disabled{opacity:.5;cursor:default}
+#console nav button.active:after{content:"";position:absolute;background:#67d778;bottom:0;left:0;right:0;height:3px}
+#console nav button:hover,#console .web:hover,#console .link:hover{color:var(--green)}
+#console .web{margin-left:auto;gap:7px;color:#b7c4d0;white-space:nowrap;font-size:13px}
+#console .body{padding:22px clamp(16px,2.25vw,42px) 0;max-width:2000px;margin:auto}
+#console .titlebar,#console .title,#console .row{justify-content:space-between;gap:12px}
+#console h1{font-size:clamp(23px,2.02vw,32px);font-weight:600;letter-spacing:-.8px}
+#console .tools{gap:10px}
+#console .btn,#console .select{height:35px;border:1px solid #3b4857;border-radius:5px;display:inline-flex;align-items:center;gap:9px;background:#1c2530;padding:0 12px;font-size:13px;font-weight:500;position:relative}
+#console .btn:hover,#console .select:hover{background:#293746}
+#console select{appearance:none;cursor:pointer;background:none;padding:0 19px 0 0;outline:none;height:32px}
+#console option{background:#202a36;color:white}
+#console .select>svg:last-child{position:absolute;right:9px;pointer-events:none}
+#console .search{gap:8px;margin:17px 0 16px}
+#console .input{gap:11px;flex:1;height:43px;padding:0 12px;border:1px solid #42505f;background:#0e131a;border-radius:5px;min-width:0}
+#console .input:focus-within{border-color:#75d987;box-shadow:0 0 0 1px #75d98738}
+#console .input .index,#console input{font:13px/1.3 Consolas,monospace}
+#console .index{color:#83de91;white-space:nowrap;display:flex;align-items:center;gap:10px;border-right:1px solid #3c4754;padding-right:13px}
+#console input{flex:1;min-width:0;background:none;outline:none;padding:0;height:100%}
+#console input::placeholder{color:#8998aa;opacity:1}
+#console .search .run{border-radius:5px;background:#69d37b;color:#082318;height:43px;padding:0 23px;display:flex;align-items:center;gap:8px;font-weight:650}
+#console .run:hover{background:#82e795}
+#console .quiet{color:#afbdcd;display:flex;gap:6px;align-items:center}
+#console .quiet:hover{color:white}
+#console .help,#console .error{padding:10px 14px 12px;margin:-5px 0 14px;color:#cbd6e3;background:#182433;border:1px solid #354458;font-size:13px;border-radius:5px}
+#console .error{color:#ffbcaa}
+#console [hidden]{display:none!important}
+#console .metrics,#console .pairgrid{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#console .panel,#console .metric{border:1px solid var(--line);background:var(--surface);border-radius:7px;min-width:0;text-align:left;position:relative}
+#console .metric{padding:15px 18px 16px;overflow:hidden}
+#console .metric:hover,#console .metric.selected{border-color:var(--accent);background:#202a36}
+#console .kpihead{gap:8px;color:#c8d2df;font-weight:500;font-size:14px}
+#console .kpihead svg{color:var(--accent)}
+#console .num{font-weight:600;font-size:clamp(26px,2.25vw,38px);letter-spacing:-1px;line-height:1.18;margin-top:8px}
+#console .spark{width:32%;max-width:135px;position:absolute;right:6%;bottom:16px;height:37px}
+#console .pairgrid{grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);margin-top:14px}
+#console .pairgrid.bottom{grid-template-columns:minmax(0,1fr) minmax(0,1.88fr)}
+#console .panel{padding:17px 19px}
+#console h2{font-size:16px;font-weight:600;letter-spacing:-.15px}
+#console .legend{gap:15px;color:#c2cbd8;font-size:12px}
+#console .legend button{display:flex;align-items:center;gap:6px}
+#console .legend button.dim{opacity:.45;text-decoration:line-through}
+#console .dot{height:9px;width:9px;display:inline-block;border-radius:50%;background:var(--color);flex-shrink:0}
+#console .pair{gap:18px}
+#console .chartmode{background:#121922;border:1px solid #364353;border-radius:5px;padding:2px}
+#console .chartmode button{padding:5px 7px;color:#9caabc;border-radius:3px}
+#console .chartmode button.active{background:#354457;color:#fff}
+#console .plot{position:relative;height:218px;margin-top:12px}
+#console .axis{fill:#a2b1c3;font:11.5px "Segoe UI",sans-serif}
+#console .tooltip{position:absolute;padding:10px 13px;background:#0e141d;border:1px solid #465363;border-radius:5px;color:#dce7f0;box-shadow:0 4px 16px #0005;min-width:160px;font-size:12px;line-height:1.8;pointer-events:none;z-index:4}
+#console .donut-layout{display:flex;align-items:center;justify-content:space-between;gap:6%;min-height:224px;margin-top:14px}
+#console .donut{position:relative;flex:0 0 43%;max-width:206px;aspect-ratio:1/1;margin:auto}
+#console .donut svg{width:100%;height:100%;transform:rotate(-90deg)}
+#console .ring{transition:opacity .1s;cursor:pointer}
+#console .center{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;text-align:center;pointer-events:none}
+#console .center b{font-size:clamp(17px,1.68vw,29px);font-weight:600;letter-spacing:-.65px}
+#console .center span{font-size:12px;color:var(--muted);padding:0 17%;line-height:1.2;overflow:hidden}
+#console .breakdown{flex:1;min-width:0}
+#console .breakdown button{width:100%;display:flex;align-items:center;gap:8px;height:34px;padding:0 4px;border-radius:3px;font-size:13px;color:#cfd9e5}
+#console .breakdown button:hover,#console .breakdown button.on{background:#2a3848}
+#console .breakdown strong{font-weight:600;color:#ecf1f8;margin-left:auto}
+#console .truncate{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#console .link{color:var(--green);display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500}
+#console .muted{font-size:12px;color:var(--muted)}
+#console .ports{display:flex;flex-direction:column;margin-top:17px;gap:12px}
+#console .ports button{display:grid;align-items:center;grid-template-columns:58px minmax(40px,1fr) 62px;gap:10px;width:100%;font-size:13px;text-align:left;height:24px;color:#d5dfec}
+#console .ports b{text-align:right;font-weight:500}
+#console .track{height:9px;background:#2b3644;border-radius:2px}
+#console .track span{display:block;height:100%;background:#51bdd7;border-radius:2px;min-width:2px}
+#console .ports button:hover .track span{background:#91f1ff}
+#console .wrapper{overflow:auto;margin:15px -19px -8px}
+#console table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px;color:#dbe3ef}
+#console th,#console td{text-align:left;font-weight:400;padding:10px 12px;line-height:18px;border-bottom:1px solid #2d3744}
+#console th{background:#151c25;font-size:12px;font-weight:500;color:#aebdd0;padding-block:8px}
+#console th:first-child,#console td:first-child{padding-left:19px}
+#console td:first-child button{color:#79c6fc;font-family:Consolas,monospace;font-size:13px}
+#console tbody tr:hover{background:#243242;cursor:pointer}
+#console td:last-child{padding-right:18px;color:#98adc2;text-align:right}
+#console .badge{color:var(--color);display:inline-flex;align-items:center;font-weight:500;gap:6px;font-size:12px}
+#console .badge .dot{height:7px;width:7px}
+#console .empty{color:var(--muted);min-height:182px;display:grid;place-content:center}
+#console .foot{padding:14px 0 3px;color:#96a7bb;font-size:12px;display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap}
+@container(max-width:1230px){
+ #console .bar{gap:22px}#console .brand>span+span{display:none}#console .spark{width:26%}
+ #console .pairgrid{grid-template-columns:1.41fr 1fr}#console .panel{padding:15px}#console .wrapper{margin-inline:-15px}
+ #console .donut-layout{gap:4%}#console .breakdown button{font-size:12px}
+ #console .pairgrid.bottom{grid-template-columns:1fr 1.7fr}
+}
+@container(max-width:990px){
+ #console .bar{flex-wrap:wrap;gap:0 14px;padding-top:11px}#console .brand>span+span{display:inline}
+ #console nav{order:3;width:100%;overflow-x:auto;gap:24px;height:44px}#console nav button{font-size:13px}
+ #console .metrics{grid-template-columns:1fr 1fr}#console .spark{width:36%}
+ #console .pairgrid,#console .pairgrid.bottom{grid-template-columns:minmax(0,1fr)}
+ #console .donut-layout{max-width:570px;margin-inline:auto;gap:9%}
+ #console .breakdown button{font-size:14px}
+}
+@container(max-width:600px){
+ #console .short{display:inline}#console .long{display:none}
+ #console nav{gap:9px;justify-content:space-between}#console nav button{font-size:12px}
+ #console .tools{flex-wrap:wrap;gap:6px}#console .btn,#console .select{padding-inline:8px}
+ #console .input{padding-inline:9px;gap:4px}#console input{font-size:12px}
+ #console .titlebar{flex-wrap:wrap}#console .body{padding-top:15px}#console .brand{gap:9px;font-size:13px}
+ #console .brand span+span{padding-left:9px}#console .wordmark{font-size:23px}
+ #console .input .index,#console .run span,#console .spark,#console .chartmode{display:none}
+ #console .search .run{padding:0 14px}#console .metric{padding:12px}#console .num{font-size:23px}#console .kpihead{font-size:12px}
+ #console .metrics,#console .pairgrid{gap:9px}#console .pairgrid{margin-top:9px}#console h2{font-size:14px}
+ #console .donut-layout{gap:4%;min-height:150px}#console .breakdown button{font-size:11px;gap:4px}
+ #console .legend{gap:8px;font-size:11px}#console .title{flex-wrap:wrap}
+ #console .muted{font-size:11px}#console .center b{font-size:15px}
+}
+@container(max-width:360px){
+ #console .brand>span+span{display:none}#console .num{font-size:20px}
+ #console nav button{font-size:11px}#console .panel{padding-inline:12px}#console .wrapper{margin-inline:-12px}
+ #console .metric{padding:10px 8px}#console .kpihead{gap:4px;font-size:11px}
+}

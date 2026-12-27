@@ -1,0 +1,46 @@
+.soc-stats,.soc-matrix {
+  font: 14px/1.4 "Segoe UI",sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: #edf3f7;
+  margin: 0;
+  width: 100%;
+}
+.soc-stat-wrap {container-type: inline-size}
+.soc-stats {
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  gap: 10px;
+}
+.soc-stats>div {
+  background: #1b222c;
+  border: 1px solid #313c48;
+  border-radius: 6px;
+  padding: 13px 15px;
+}
+.soc-stats dt,.soc-matrix th {font-weight: 500;color: #b9c7d6;font-size: 13px}
+.soc-stats dd {margin: 4px 0 0;font-weight: 600;font-size: clamp(21px,1.75vw,30px)}
+.soc-stats small {color: #71dc84;font-size: 14px;margin-left: 5px}
+.soc-matrix {border-collapse: separate;border-spacing: 4px;text-align: center}
+.soc-matrix th,.soc-matrix td {padding: 8px 4px;border: 0;text-align: center}
+.soc-matrix td {
+  font-size: clamp(17px,1.55vw,26px);
+  font-weight: 600;
+  padding-block: 14px;
+  border-radius: 5px;
+  background: #38282a;
+  color: #ffac9e;
+  width: 40%;
+}
+.soc-matrix .hit {background: #16342f;color: #79e4bc}
+.soc-matrix small {display: block;color: #d5dee7;font-size: 12px;font-weight: 400}
+@container (max-width: 1130px) {
+  .soc-stats {grid-template-columns: repeat(3,minmax(0,1fr))}
+}
+@container (max-width: 552px) {
+  .soc-stats {grid-template-columns: repeat(2,minmax(0,1fr))}
+  .soc-stats>div {padding: 10px}
+  .soc-stats dd {font-size: 19px}
+}
+@container (max-width: 330px) {
+  .soc-stats {grid-template-columns: 1fr}
+}
