@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SOC Alert Triage",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "pythonArgs": ["-Xfrozen_modules=off"],
+            "args": [
+                "run", "app.py",
+                "--server.address=localhost",
+                "--browser.gatherUsageStats=false"
+            ],
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/.venv/stdlib-fix"
+            },
+            "preLaunchTask": "Prepare SOC environment",
+            "console": "internalConsole",
+            "redirectOutput": true,
+            "internalConsoleOptions": "openOnSessionStart",
+            "justMyCode": true
+        }
+    ]
+}
