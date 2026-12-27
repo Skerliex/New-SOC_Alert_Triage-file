@@ -1,0 +1,94 @@
+<dashboard version="1.1">
+  <label>SOC Alert Triage</label>
+  <description>Network flow snapshot from eight Kaggle files. Re-export to refresh counts and decisions.</description>
+  <row>
+    <panel>
+      <title>Attack labels</title>
+      <chart>
+        <search>
+          <query>| makeresults format=csv data="label,flows
+DoS Hulk,231073
+PortScan,158930
+DDoS,128027
+DoS GoldenEye,10293
+FTP-Patator,7938
+SSH-Patator,5897
+DoS slowloris,5796
+DoS Slowhttptest,5499
+Bot,1966
+Web Attack - Brute Force,1507
+Web Attack - XSS,652
+Infiltration,36
+Web Attack - Sql Injection,21
+Heartbleed,11" | table label flows</query>
+        </search>
+        <option name="charting.chart">bar</option>
+      </chart>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Capture files</title>
+      <chart>
+        <search>
+          <query>| makeresults format=csv data="capture,attack_flows,benign_flows
+MON,0,529918
+TUE,13835,432074
+WED,252672,440031
+THU-WEB,2180,168186
+THU-PM,36,288566
+FRI-AM,1966,189067
+FRI-PS,158930,127537
+FRI-DD,128027,97718" | table capture attack_flows benign_flows</query>
+        </search>
+        <option name="charting.chart">column</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Top destination ports in attack flows</title>
+      <chart>
+        <search>
+          <query>| makeresults format=csv data="destination_port,flows
+80,383239
+21,8181
+22,6140
+8080,1421
+444,256
+443,240
+139,197
+445,179
+2910,161
+2998,161" | table destination_port flows</query>
+        </search>
+        <option name="charting.chart">column</option>
+      </chart>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Current severity</title>
+      <chart>
+        <search>
+          <query>| makeresults format=csv data="severity,flows
+Low,2273097
+Medium,174272
+High,383306
+Critical,68" | table severity flows</query>
+        </search>
+        <option name="charting.chart">column</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Analyst classifications</title>
+      <table>
+        <search>
+          <query>| makeresults format=csv data="classification,flows
+Unreviewed,2830743
+True Positive,0
+False Positive,0
+Needs Review,0" | table classification flows</query>
+        </search>
+      </table>
+    </panel>
+  </row>
+</dashboard>
